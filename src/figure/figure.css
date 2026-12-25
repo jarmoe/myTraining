@@ -1,0 +1,13 @@
+.figure { display: block; width: 100%; height: auto; }
+.figure-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.figure path, .figure line { stroke-linecap: round; stroke-linejoin: round; }
+.fig-floor { stroke: var(--fig-floor); stroke-width: 3; }
+.fig-limb { fill: none; stroke: var(--fig-body); stroke-width: 9.5; }
+.fig-arm { fill: none; stroke: var(--fig-body); stroke-width: 7.5; }
+.fig-limb.far, .fig-arm.far { stroke: var(--fig-far); }
+.fig-neck { stroke: var(--fig-body); stroke-width: 6; }
+.fig-trunk { fill: none; stroke: var(--fig-shirt); stroke-width: 15; }
+.fig-trunk-front { fill: var(--fig-shirt); stroke: var(--fig-shirt); stroke-width: 9; }
+.fig-head { fill: var(--fig-body); }
+.fig-iron { fill: var(--fig-iron); }
+.fig-handle { fill: none; stroke: var(--fig-iron); stroke-width: 3.4; }
